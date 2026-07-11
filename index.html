@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Wakuwaku Matcha</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<!--[if IE 6]>
+		<link rel="stylesheet" type="text/css" href="css/ie6.css">
+	<![endif]-->
+<script>
+
+window.onload = function () {
+
+	document.getElementById("welcomeMessage").innerHTML =
+		"🍵 Welcome to Wakuwaku Matcha!";
+
+}
+
+function checkMatchaLevel() {
+
+	var level = document.getElementById("matchaLevel").value;
+
+	var message = "";
+
+	if(level=="deep"){
+
+		message =
+		"Great! Hope that we can help you find your next matcha.";
+
+	}
+
+	else if(level=="new"){
+
+		message =
+		'Click "Matcha Recommendation" and please go through and pick your next Matcha buddy. We have detailed reviews and recommendations there.';
+
+	}
+
+	else{
+
+		message =
+		"Please choose an option first.";
+
+	}
+
+	document.getElementById("result").inner1TML = message;
+
+}
+
+</script>
+</head>
+<body>
+	<div style="background:#ffffcc; padding:10px; text-align:center; font-weight:bold;">
+    Original template:
+    <a href="https://freewebsitetemplates.com/preview/pizzapastawebtemplate/index.html" target="_blank">
+        https://freewebsitetemplates.com/preview/pizzapastawebtemplate/index.html
+    </a>
+</div>
+	<div id="header">
+	<div>
+
+		<ul class="first">
+			<li class="current"><a href="index.html">Home</a></li>
+			<li><a href="menu.html">Matcha Recommendation</a></li>
+		</ul>
+
+		<div>
+			<a href="index.html">
+				<img src="images/logo.jpg" alt="Wakuwaku Matcha Logo">
+			</a>
+		</div>
+
+		<ul>
+			<li><a href="about.html">About</a></li>
+			<li><a href="blog.html">Reviews</a></li>
+		</ul>
+
+	</div>
+	<div class="welcome-banner">
+    <h2 id="welcomeMessage"></h2>
+</div>
+
+	<span></span>
+</div>
+	<div id="content">
+
+	
+
+	<h1>Wakuwaku Matcha is...</h1>
+
+<p>
+	Wakuwaku Matcha is a <strong class="highlight">student-led entrepreneurship project</strong> dedicated to introducing the beauty of authentic Japanese matcha to a wider audience. Rather than manufacturing our own products, we <strong class="highlight">partner with carefully selected matcha brands</strong> from Tokyo and across Japan to recommend high-quality matcha tailored to different <strong class="highlight">moods, tastes, and lifestyles</strong>.
+</p>
+
+<p>
+	Our mission is to make discovering matcha <strong class="highlight">simple, enjoyable, and approachable</strong> through honest recommendations, beginner-friendly guides, and thoughtfully curated selections. Whether you're searching for a ceremonial-grade matcha to relax or a vibrant culinary matcha for your favourite latte, we help you find <strong class="highlight">the perfect cup for every moment</strong>.
+</p>
+
+<p>
+	At Wakuwaku Matcha, we believe every cup should bring a sense of <em>wakuwaku</em> (ワクワク)—a feeling of <strong class="highlight">excitement, curiosity, and happiness</strong>. Our goal is to inspire students, tea lovers, and beginners alike to explore Japanese tea culture with confidence.
+</p>
+	
+
+	<div class="matcha-box">
+
+		<h2>How are you familiar with Matcha?</h2>
+
+		<p>Please choose the option that best describes you.</p>
+
+		<select id="matchaLevel">
+
+			<option value="">-- Select an option --</option>
+
+			<option value="deep">
+				I am deeply into it
+			</option>
+
+			<option value="new">
+				I just started with it
+			</option>
+
+		</select>
+
+		<button onclick="checkMatchaLevel()">
+			Submit
+		</button>
+
+		<p id="result"></p>
+
+	</div>
+	<div class="quote-box">
+
+    <p class="quote">
+        “Every cup of matcha tells a story.
+        Our mission is to help you find the one that tells yours.”
+    </p>
+
+    <p class="quote-author">
+        — Wakuwaku Matcha
+    </p>
+
+</div>
+
+</div>
+	<div id="footer">
+		<div>
+			<ul>
+				<li id="pasta">
+    <div class="footer-text">
+        <span>Benefits of Matcha</span>
+
+        <p>
+            Discover how matcha supports focus, provides natural energy,
+            and is rich in antioxidants for a healthier lifestyle.
+        </p>
+
+        <a href="about.html" class="more">Learn More</a>
+    </div>
+
+    <div class="footer-image">
+        <img src="images/benefit-bg.jpg" alt="Benefits of Matcha">
+    </div>
+</li>
+				<li id="pizza">
+    <div class="footer-text">
+        <span>Matcha Recommendations</span>
+
+        <p>
+            Explore our beginner-friendly and premium matcha
+            recommendations to find the perfect tea.
+        </p>
+
+        <a href="menu.html" class="more">Explore</a>
+    </div>
+
+    <div class="footer-image">
+        <img src="images/enjoy-bg.jpg" alt="Matcha Recommendations">
+    </div>
+</li>
+				<li id="callus">
+    <div class="footer-text">
+        <span>Contact Us</span>
+
+        <p>
+            <strong>Email:</strong><br>
+            <i>wakuwaku@matcha.com</i>
+        </p>
+
+        <p>
+            <strong>Location:</strong><br>
+            Uji, Kyoto, Japan
+        </p>
+    </div>
+
+    <div class="footer-image">
+        <img src="images/contact-bg.jpg" alt="Contact Us">
+    </div>
+</li>
+			</ul>
+		</div>
+		<div class="section">
+	<div>
+		<p>
+			Student ID: YOUR STUDENT ID &nbsp; | &nbsp;
+			Name: YOUR NAME
+		</p>
+	</div>
+</div>
+	</div>
+</body>
+</html>
